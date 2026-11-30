@@ -1,0 +1,98 @@
+[
+  {
+    "id": "pm-kisan-demo",
+    "name": "PM-KISAN Samman Nidhi (Prototype Guidance)",
+    "category": "farmer",
+    "purpose": "Direct income support for small and marginal farmer families to help with agricultural and household expenses.",
+    "target_beneficiaries": "Small and marginal landholding farmers",
+    "eligibility": {
+      "roles": ["farmer"],
+      "max_income": 300000,
+      "states": ["all", "punjab", "haryana", "uttar pradesh", "rajasthan", "bihar", "madhya pradesh"]
+    },
+    "basic_eligibility_text": "Cultivable landholding farmer families subject to scheme exclusion criteria.",
+    "possible_benefits": "Up to Rs. 6,000 per year in three equal installments (prototype reference).",
+    "documents_required": ["Aadhaar Card", "Landholding Records (Jamabandi/Khasra)", "Bank Account Passbook"],
+    "official_link": "https://pmkisan.gov.in/"
+  },
+  {
+    "id": "post-matric-scholarship-demo",
+    "name": "Post-Matric Student Scholarship (Prototype Guidance)",
+    "category": "student",
+    "purpose": "Financial support for students from economically weaker sections pursuing higher secondary, college, or vocational education.",
+    "target_beneficiaries": "School and college students from eligible income groups",
+    "eligibility": {
+      "roles": ["student"],
+      "max_income": 250000,
+      "states": ["all", "punjab", "haryana", "delhi", "himachal pradesh"]
+    },
+    "basic_eligibility_text": "Enrolled in recognized post-matric course with annual family income within state/central limits.",
+    "possible_benefits": "Tuition fee reimbursement and monthly maintenance allowance depending on category.",
+    "documents_required": ["Student ID / Admission Proof", "Income Certificate", "Aadhaar Card", "Bank Passbook"],
+    "official_link": "https://scholarships.gov.in/"
+  },
+  {
+    "id": "ayushman-sehat-demo",
+    "name": "Ayushman Bharat / Sarbat Sehat Bima (Prototype Guidance)",
+    "category": "healthcare",
+    "purpose": "Cashless secondary and tertiary healthcare coverage at empanelled public and private hospitals.",
+    "target_beneficiaries": "Economically vulnerable families, farmers, and eligible state ration-card holders",
+    "eligibility": {
+      "roles": ["farmer", "student", "shopkeeper", "other"],
+      "max_income": 300000,
+      "states": ["all", "punjab", "haryana", "himachal pradesh", "rajasthan"]
+    },
+    "basic_eligibility_text": "Families listed in SECC database or holding eligible state health/ration cards.",
+    "possible_benefits": "Health coverage up to Rs. 5,00,000 per family per year at empanelled hospitals.",
+    "documents_required": ["Aadhaar Card", "Ration Card / Family ID", "e-SHRAM or Farmer Card (if applicable)"],
+    "official_link": "https://pmjay.gov.in/"
+  },
+  {
+    "id": "lakhpati-mahila-demo",
+    "name": "Mahila Samridhi & Self-Help Support (Prototype Guidance)",
+    "category": "women",
+    "purpose": "Skill training, micro-credit linkage, and livelihood support for rural women and self-help groups.",
+    "target_beneficiaries": "Women entrepreneurs, SHG members, and rural women",
+    "eligibility": {
+      "roles": ["shopkeeper", "farmer", "other"],
+      "max_income": 400000,
+      "states": ["all", "punjab", "haryana", "uttar pradesh", "rajasthan"]
+    },
+    "basic_eligibility_text": "Adult women residing in rural or semi-urban areas participating in SHGs or micro-enterprises.",
+    "possible_benefits": "Low-interest micro-enterprise credit and vocational training support.",
+    "documents_required": ["Aadhaar Card", "Bank Account Details", "SHG Membership / Residence Proof"],
+    "official_link": "https://nrlm.gov.in/"
+  },
+  {
+    "id": "pm-svanidhi-mudra-demo",
+    "name": "Small Shopkeeper & Street Vendor Credit (PM SVANidhi / Mudra)",
+    "category": "business",
+    "purpose": "Affordable working capital loans for small shopkeepers, kirana stores, and street vendors.",
+    "target_beneficiaries": "Small shopkeepers, vendors, and micro-business owners",
+    "eligibility": {
+      "roles": ["shopkeeper", "other"],
+      "max_income": 500000,
+      "states": ["all", "punjab", "haryana", "delhi", "uttar pradesh"]
+    },
+    "basic_eligibility_text": "Active micro-enterprise or vending activity with valid identity and local business proof.",
+    "possible_benefits": "Collateral-free working capital loan starting from Rs. 10,000 to Rs. 50,000+ with interest subsidy.",
+    "documents_required": ["Aadhaar Card", "PAN Card (if available)", "Bank Statement", "Shop / Vending Certificate"],
+    "official_link": "https://pmsvanidhi.mohua.gov.in/"
+  },
+  {
+    "id": "pm-awas-gramin-demo",
+    "name": "PMAY-Gramin Housing Assistance (Prototype Guidance)",
+    "category": "housing",
+    "purpose": "Financial assistance for building a pucca house with basic amenities for houseless or kutcha-house families.",
+    "target_beneficiaries": "Rural families without a pucca house",
+    "eligibility": {
+      "roles": ["farmer", "shopkeeper", "other"],
+      "max_income": 250000,
+      "states": ["all", "punjab", "haryana", "bihar", "uttar pradesh", "rajasthan"]
+    },
+    "basic_eligibility_text": "Rural households lacking a permanent pucca house and meeting socio-economic criteria.",
+    "possible_benefits": "Financial grant support in installments for house construction.",
+    "documents_required": ["Aadhaar Card", "Job Card / Income Proof", "Bank Account Details", "Land / Plot Proof"],
+    "official_link": "https://pmayg.nic.in/"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "city-care-clinic",
+    "name": "City Care Clinic",
+    "location": "Model Town, Ludhiana",
+    "specialties": ["General Medicine", "Family Physician"],
+    "timings": "09:00 AM - 06:00 PM"
+  },
+  {
+    "id": "punjab-sehat-kendra",
+    "name": "Punjab Sehat Kendra",
+    "location": "Civil Lines, Amritsar",
+    "specialties": ["General Checkup", "Pediatrics", "Diabetes Care"],
+    "timings": "08:30 AM - 05:00 PM"
+  },
+  {
+    "id": "gramin-aarogya-clinic",
+    "name": "Gramin Aarogya Clinic",
+    "location": "Main Bazar, Patiala",
+    "specialties": ["Primary Care", "Maternal Health", "Blood Pressure"],
+    "timings": "09:00 AM - 04:00 PM"
+  }
+]

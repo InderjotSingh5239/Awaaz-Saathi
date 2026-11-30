@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: #FFF9F0;
+    color: #383B35;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Subtle Indian regional geometric hairline accent */
+.warm-cultural-border {
+  background-image: repeating-linear-gradient(90deg,
+      #C96F4A 0px,
+      #C96F4A 18px,
+      #F3C969 18px,
+      #F3C969 36px,
+      #8FA58A 36px,
+      #8FA58A 54px);
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.75;
+  }
+
+  70% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+@keyframes listenBar {
+
+  0%,
+  100% {
+    transform: scaleY(0.35);
+    opacity: 0.75;
+  }
+
+  50% {
+    transform: scaleY(1.25);
+    opacity: 1;
+  }
+}
+
+@keyframes speakWave {
+
+  0%,
+  100% {
+    transform: scaleY(0.45);
+  }
+
+  50% {
+    transform: scaleY(1.3);
+  }
+}
+
+@keyframes thinkingDot {
+
+  0%,
+  80%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.45;
+  }
+
+  40% {
+    transform: translateY(-5px);
+    opacity: 1;
+  }
+}
+
+.mic-pulse-ring {
+  animation: pulseRing 1.9s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+.mic-pulse-ring-delayed {
+  animation: pulseRing 1.9s cubic-bezier(0.24, 0, 0.38, 1) 0.7s infinite;
+}
+
+.listen-bar {
+  animation: listenBar 0.85s ease-in-out infinite;
+}
+
+.speak-bar {
+  animation: speakWave 0.85s ease-in-out infinite;
+}
+
+.thinking-dot {
+  animation: thinkingDot 1.2s ease-in-out infinite;
+}

@@ -1,0 +1,993 @@
+{
+  "intents": [
+    "electricity_bill",
+    "government_scheme",
+    "clinic_appointment",
+    "repeat_response",
+    "change_language",
+    "greeting",
+    "unknown_intent"
+  ],
+  "examples": [
+    {
+      "text": "Mujhe apna bijli da bill check karna hai",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Mera bijli da bill check karo",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Bijli ka bill kitna aaya hai",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Check my electricity bill",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Electricity bill amount check karna hai",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Mere account da balance nahi bill amount check karna hai",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Mera light bill kitna hai",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "PSPCL bijli bill dekhna hai",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Bijli bill ki last date kya hai",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Mera bijli da bill kinna hai te due date ki hai",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Power bill check please",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Bill dekhna si apna bijli da",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Ghar da bijli bill pata karna hai",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Can you tell me my electricity bill due date",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Meter da bill kitna banya hai",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Mera bijlee bil check kardo",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Apna electricity account bill dekhna hai",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Bijli ka bakaya bill bataiye",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "ਮੇਰਾ ਬਿਜਲੀ ਦਾ ਬਿੱਲ ਚੈੱਕ ਕਰੋ",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "मेरा बिजली का बिल चेक करना है",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Check bijli bill",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "How much is my electricity bill",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Bijli bill status batao",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Mainu apna bijli bill vekhna hai",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Iss mahine da bijli bill kinna aaya",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Kya mera light da bill jama ho gaya",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Electricity meter bill details please",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Dukan da bijli bill check karna hai",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Bijli bill jama karne ki aakhri tarikh",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Please check my PSPCL account bill",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Mera bijli khata bill dasso ji",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Light ka bill kitne rupaye ka hai",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Tell me my pending electricity bill",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Bijli bill check kar do bhai",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "बिजली बिल की आखिरी तारीख क्या है",
+      "intent": "electricity_bill"
+    },
+    {
+      "text": "Mere layi kehri government scheme hai",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Mujhe government scheme ke baare mein batao",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Sarkari yojana ke baare mein jankari chahiye",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Sarkari yojanavan dasso",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Tell me about government schemes",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Kisan ke liye koi sarkari scheme hai kya",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Kisana layi kehri yojana hai",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Student scholarship scheme check karni hai",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Mahilaon ke liye government scheme batao",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Dukandar ke liye loan ya scheme chahiye",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Small business support scheme in Punjab",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Ghar banane layi sarkari madad yojana",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Which government benefits can I get",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Sarkar ki taraf se koi sahayata scheme",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Farmer assistance scheme details",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Healthcare government yojana bataiye",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Mainu sarkari yojana bare dasso",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Housing scheme eligibility check karna hai",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "मेरे लिए कौन सी सरकारी योजना है",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "ਮੇਰੇ ਲਈ ਕਿਹੜੀ ਸਰਕਾਰੀ ਯੋਜਨਾ ਹੈ",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Government scheme dasso",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Koi nayi sarkari scheme aayi hai",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Show me farmer and student schemes",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Yojana guidance chahidi hai",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Kisan samman nidhi yojana ke baare mein batao",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Padhai ke liye scholarship yojana chahiye",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Sarkari pension ya sahayata scheme",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Find eligible welfare schemes for my family",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Punjab sarkar diyan yojanavan dasso",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Kheti layi sarkari subsidy scheme",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Awas yojana ke liye eligibility kya hai",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Small shopkeeper government loan scheme",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Bimari ke ilaj layi sarkari sehat scheme",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Sarkari madad kaise mil sakti hai",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Government welfare benefits check karo",
+      "intent": "government_scheme"
+    },
+    {
+      "text": "Clinic appointment book karni hai",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Mujhe clinic mein appointment leni hai",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Doctor ki appointment book karo",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Hospital mein doctor ko dikhana hai",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "I want to book a clinic appointment",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Clinic appointment chahidi hai",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Dawakhane da time book karna hai",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Doctor nu milna hai appointment layi",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Schedule a clinic visit",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Sehat clinic vich parchi katwani hai",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "City Care Clinic mein appointment chahiye",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Book doctor slot for tomorrow",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Aspatal ki appointment leni hai",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Mainu doctor kol jana hai appointment book kardo",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Need a medical checkup appointment",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Clinic vich doctor da samay book karo",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Daktar sahab se milne ka time chahiye",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Doctor appointment please",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "डॉक्टर की अपॉइंटमेंट बुक करनी है",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "ਕਲੀਨਿਕ ਅਪਾਇੰਟਮੈਂਟ ਬੁੱਕ ਕਰਨੀ ਹੈ",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Book clinic appointment",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Clinic visit book karni hai",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Appointment leni hai clinic ki",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Can you book a hospital appointment",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Kal subah clinic da slot book karo",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Sehat kendra mein doctor appointment chahiye",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Dawai lene ke liye doctor ka time book karo",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Health checkup ke liye clinic slot chahida",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Book my visit to the local clinic",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Doctor ko dikhane ki parchi book karni hai",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Hospital appointment fix kardo ji",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "I need to see a doctor at the clinic",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Dawakhane vich number lagwana hai",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Clinic mein aaj ya kal ki appointment",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Reserve a clinic doctor appointment",
+      "intent": "clinic_appointment"
+    },
+    {
+      "text": "Dubara sunao",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Dubara bolo",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Phir se batao",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Repeat that please",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Say that again",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Ek baar phir se sunao",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Dubara dasso ki keha",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Samajh nahi aaya dubara boliye",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Can you repeat your answer",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Dobara suno",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Fir se kaho",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Please repeat",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "ਦੁਬਾਰਾ ਦੱਸੋ",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "दोबारा बताइए",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Repeat response",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Speak again please",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "I did not hear repeat please",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Ek vaar hor dasso",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Pichhla jawab dubara sunao",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Mujhe sunai nahi diya phir se bolo",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Repeat the last message",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Dobara padh ke sunao",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Mainu dubara sunna hai",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Could you say that one more time",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Ek baar aur boliye ji",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Dubara bol ke dasso",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Repeat answer please",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Phir se sunaiye",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Hor vaar sunao ji",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Replay the response",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "दोबारा सुनाओ",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "ਦੁਬਾਰਾ ਸੁਣਾਓ",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Say it again slowly",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Dobara dasso ji",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Repeat last reply",
+      "intent": "repeat_response"
+    },
+    {
+      "text": "Bhasha badlo",
+      "intent": "change_language"
+    },
+    {
+      "text": "Language change karo",
+      "intent": "change_language"
+    },
+    {
+      "text": "Switch to Hindi",
+      "intent": "change_language"
+    },
+    {
+      "text": "Switch to Punjabi",
+      "intent": "change_language"
+    },
+    {
+      "text": "Switch to English",
+      "intent": "change_language"
+    },
+    {
+      "text": "Hindi mein baat karo",
+      "intent": "change_language"
+    },
+    {
+      "text": "Punjabi vich gall karo",
+      "intent": "change_language"
+    },
+    {
+      "text": "Speak in English please",
+      "intent": "change_language"
+    },
+    {
+      "text": "Change language to Punjabi",
+      "intent": "change_language"
+    },
+    {
+      "text": "Zaban badalni hai",
+      "intent": "change_language"
+    },
+    {
+      "text": "Angrezi mein bolo",
+      "intent": "change_language"
+    },
+    {
+      "text": "Boli badlo",
+      "intent": "change_language"
+    },
+    {
+      "text": "ਭਾਸ਼ਾ ਬਦਲੋ",
+      "intent": "change_language"
+    },
+    {
+      "text": "भाषा बदलो",
+      "intent": "change_language"
+    },
+    {
+      "text": "Change the language",
+      "intent": "change_language"
+    },
+    {
+      "text": "Hindi bhasha lagao",
+      "intent": "change_language"
+    },
+    {
+      "text": "Punjabi language select karo",
+      "intent": "change_language"
+    },
+    {
+      "text": "Talk in Hindi",
+      "intent": "change_language"
+    },
+    {
+      "text": "Change language to Hindi",
+      "intent": "change_language"
+    },
+    {
+      "text": "Change language to English",
+      "intent": "change_language"
+    },
+    {
+      "text": "Punjabi mein bolo ji",
+      "intent": "change_language"
+    },
+    {
+      "text": "English bhasha chahidi hai",
+      "intent": "change_language"
+    },
+    {
+      "text": "Hindi vich jawab do",
+      "intent": "change_language"
+    },
+    {
+      "text": "Switch language please",
+      "intent": "change_language"
+    },
+    {
+      "text": "Bhasha badalni hai ji",
+      "intent": "change_language"
+    },
+    {
+      "text": "Use Punjabi language",
+      "intent": "change_language"
+    },
+    {
+      "text": "Use Hindi language",
+      "intent": "change_language"
+    },
+    {
+      "text": "Angrezi bhasha set karo",
+      "intent": "change_language"
+    },
+    {
+      "text": "Punjabi boli lagao",
+      "intent": "change_language"
+    },
+    {
+      "text": "Can we talk in English",
+      "intent": "change_language"
+    },
+    {
+      "text": "Hindi mein samjhao",
+      "intent": "change_language"
+    },
+    {
+      "text": "Punjabi mein samjhao",
+      "intent": "change_language"
+    },
+    {
+      "text": "Bhasha change karni hai",
+      "intent": "change_language"
+    },
+    {
+      "text": "Select English language",
+      "intent": "change_language"
+    },
+    {
+      "text": "Language badlo please",
+      "intent": "change_language"
+    },
+    {
+      "text": "Sat Sri Akal",
+      "intent": "greeting"
+    },
+    {
+      "text": "Namaste",
+      "intent": "greeting"
+    },
+    {
+      "text": "Hello Awaaz Saathi",
+      "intent": "greeting"
+    },
+    {
+      "text": "Hi there",
+      "intent": "greeting"
+    },
+    {
+      "text": "Namaskar ji",
+      "intent": "greeting"
+    },
+    {
+      "text": "Sat Sri Akal ji kiddan",
+      "intent": "greeting"
+    },
+    {
+      "text": "Good morning",
+      "intent": "greeting"
+    },
+    {
+      "text": "Hello ji",
+      "intent": "greeting"
+    },
+    {
+      "text": "Kiddan ho",
+      "intent": "greeting"
+    },
+    {
+      "text": "Kaise ho",
+      "intent": "greeting"
+    },
+    {
+      "text": "Adaab",
+      "intent": "greeting"
+    },
+    {
+      "text": "Hey",
+      "intent": "greeting"
+    },
+    {
+      "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ",
+      "intent": "greeting"
+    },
+    {
+      "text": "नमस्ते जी",
+      "intent": "greeting"
+    },
+    {
+      "text": "Hi how are you",
+      "intent": "greeting"
+    },
+    {
+      "text": "Hello companion",
+      "intent": "greeting"
+    },
+    {
+      "text": "Ram Ram ji",
+      "intent": "greeting"
+    },
+    {
+      "text": "Salaam ji",
+      "intent": "greeting"
+    },
+    {
+      "text": "Good afternoon ji",
+      "intent": "greeting"
+    },
+    {
+      "text": "Good evening",
+      "intent": "greeting"
+    },
+    {
+      "text": "Sat Sri Akal saathi",
+      "intent": "greeting"
+    },
+    {
+      "text": "Namaste bhai sahab",
+      "intent": "greeting"
+    },
+    {
+      "text": "Hello friend",
+      "intent": "greeting"
+    },
+    {
+      "text": "Ki haal hai ji",
+      "intent": "greeting"
+    },
+    {
+      "text": "Kya haal chaal hai",
+      "intent": "greeting"
+    },
+    {
+      "text": "Haanji sat sri akal",
+      "intent": "greeting"
+    },
+    {
+      "text": "Hey Awaaz Saathi",
+      "intent": "greeting"
+    },
+    {
+      "text": "Good morning Awaaz Saathi",
+      "intent": "greeting"
+    },
+    {
+      "text": "Namaskar",
+      "intent": "greeting"
+    },
+    {
+      "text": "Hi ji",
+      "intent": "greeting"
+    },
+    {
+      "text": "Hello how are you doing",
+      "intent": "greeting"
+    },
+    {
+      "text": "Sat sri akal ji sab theek",
+      "intent": "greeting"
+    },
+    {
+      "text": "Namaste kaise hain aap",
+      "intent": "greeting"
+    },
+    {
+      "text": "Adaab arz hai",
+      "intent": "greeting"
+    },
+    {
+      "text": "Greetings",
+      "intent": "greeting"
+    },
+    {
+      "text": "Aaj mausam kaisa hai",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Cricket score kya hua",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Mujhe gana sunao",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "What is the time right now",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Koi joke sunao",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Train ticket book karni hai",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Pizza order karna hai",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Tell me a story",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "What is the capital of India",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Mausam ki jankari do",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Play some Punjabi music",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "News sunao aaj ki",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Bazar mein sabzi ka rate",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Who won the match",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Random unclear noise words",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "bla bla testing",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Kuch bhi aise hi",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Movie ticket price",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Aaj barish hogi kya",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Mandi mein gehu ka bhav",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Bus kab aayegi",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Chai banane ki recipe",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Flight status check",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Sing a song for me",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Aaj kaun sa din hai",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Petrol diesel price today",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Gold rate kya chal raha hai",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Unclear mumble background",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Koi film dikhao",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Share market news",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Tell me a riddle",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Aaj tarikh kya hai",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Kahan ja rahe ho",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Unknown random query",
+      "intent": "unknown_intent"
+    },
+    {
+      "text": "Mujhe kuch samajh nahi",
+      "intent": "unknown_intent"
+    }
+  ]
+}

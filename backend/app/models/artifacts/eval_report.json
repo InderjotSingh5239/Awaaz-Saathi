@@ -1,0 +1,143 @@
+{
+  "total_examples": 245,
+  "train_examples": 196,
+  "val_examples": 49,
+  "vocab_size": 260,
+  "final_train_loss": 0.0028,
+  "validation_accuracy": 0.9592,
+  "confusion_matrix": [
+    [
+      7,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      7,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      7,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      7,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      7,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      7,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      5
+    ]
+  ],
+  "classification_report": {
+    "electricity_bill": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 7
+    },
+    "government_scheme": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 7
+    },
+    "clinic_appointment": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 7
+    },
+    "repeat_response": {
+      "precision": 0.875,
+      "recall": 1.0,
+      "f1_score": 0.9333,
+      "support": 7
+    },
+    "change_language": {
+      "precision": 0.875,
+      "recall": 1.0,
+      "f1_score": 0.9333,
+      "support": 7
+    },
+    "greeting": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 7
+    },
+    "unknown_intent": {
+      "precision": 1.0,
+      "recall": 0.7143,
+      "f1_score": 0.8333,
+      "support": 7
+    }
+  },
+  "example_predictions": [
+    {
+      "query": "Mera bijli da bill check karo.",
+      "normalized": "electricity bill check",
+      "predicted_intent": "electricity_bill",
+      "confidence": 0.9999
+    },
+    {
+      "query": "Mujhe government scheme ke baare mein batao.",
+      "normalized": "government scheme",
+      "predicted_intent": "government_scheme",
+      "confidence": 0.9999
+    },
+    {
+      "query": "Clinic appointment book karni hai.",
+      "normalized": "clinic appointment book",
+      "predicted_intent": "clinic_appointment",
+      "confidence": 1.0
+    },
+    {
+      "query": "Aaj mausam kaisa hai?",
+      "normalized": "aaj mausam kaisa",
+      "predicted_intent": "unknown_intent",
+      "confidence": 0.9996
+    }
+  ]
+}

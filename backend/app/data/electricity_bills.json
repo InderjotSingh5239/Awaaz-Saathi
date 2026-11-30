@@ -1,0 +1,62 @@
+[
+  {
+    "account_number": "1234567890",
+    "consumer_name": "Harpreet Singh Gill",
+    "provider": "Demo Electricity Board",
+    "billing_month": "November 2026",
+    "bill_amount": 850,
+    "currency": "INR",
+    "due_date": "30 November 2026",
+    "consumption_units": 142,
+    "payment_status": "Unpaid",
+    "village_city": "Ludhiana, Punjab"
+  },
+  {
+    "account_number": "9876543210",
+    "consumer_name": "Gurpreet Kaur Sandhu",
+    "provider": "Demo Electricity Board",
+    "billing_month": "November 2026",
+    "bill_amount": 1420,
+    "currency": "INR",
+    "due_date": "05 December 2026",
+    "consumption_units": 238,
+    "payment_status": "Unpaid",
+    "village_city": "Amritsar, Punjab"
+  },
+  {
+    "account_number": "1122334455",
+    "consumer_name": "Rajinder Kumar Sharma",
+    "provider": "Demo Electricity Board",
+    "billing_month": "November 2026",
+    "bill_amount": 520,
+    "currency": "INR",
+    "due_date": "28 November 2026",
+    "consumption_units": 88,
+    "payment_status": "Paid",
+    "village_city": "Jalandhar, Punjab"
+  },
+  {
+    "account_number": "5566778899",
+    "consumer_name": "Balwinder Singh Sidhu",
+    "provider": "Demo Electricity Board",
+    "billing_month": "November 2026",
+    "bill_amount": 2180,
+    "currency": "INR",
+    "due_date": "10 December 2026",
+    "consumption_units": 365,
+    "payment_status": "Unpaid",
+    "village_city": "Patiala, Punjab"
+  },
+  {
+    "account_number": "2468135790",
+    "consumer_name": "Simranjit Kaur Grewal",
+    "provider": "Demo Electricity Board",
+    "billing_month": "November 2026",
+    "bill_amount": 690,
+    "currency": "INR",
+    "due_date": "02 December 2026",
+    "consumption_units": 115,
+    "payment_status": "Unpaid",
+    "village_city": "Bathinda, Punjab"
+  }
+]
